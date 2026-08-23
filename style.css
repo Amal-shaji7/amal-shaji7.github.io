@@ -647,3 +647,26 @@ footer {
         grid-template-columns: 1fr !important;
     }
 }
+
+/* Force Featured Security Labs (Projects) into a strict 2-column layout */
+#projects .bento-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* Ensure project cards match heights and align content cleanly */
+#projects .bento-grid .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+/* Responsive fallback for mobile screens */
+@media (max-width: 850px) {
+    #projects .bento-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
