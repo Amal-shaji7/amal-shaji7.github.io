@@ -624,3 +624,26 @@ footer {
         grid-template-columns: 1fr !important;
     }
 }
+
+/* Projects Grid: Forces a strict 2-column layout on desktop */
+.projects-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 24px;
+    align-items: stretch; /* Ensures cards in the same row match heights */
+}
+
+/* Make sure individual project cards take full height of their grid cell */
+.projects-grid .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+/* Responsive fallback: switches to 1 column on mobile screens */
+@media (max-width: 850px) {
+    .projects-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
