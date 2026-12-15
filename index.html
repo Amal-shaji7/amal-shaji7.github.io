@@ -20,7 +20,7 @@
 
     <main class="container">
         
-        <!-- Header / Navbar -->
+        <!-- Sticky Header / Navbar (Stays Present for Scroll-Spy) -->
         <header class="navbar" id="home">
             <div class="logo">
                 <span class="prompt">//</span> SECURITY_OPS
@@ -535,11 +535,29 @@
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer>
+        <!-- Footer & End-of-Page Sentinel -->
+        <footer id="siteFooter">
             <p>Designed for Threat Analysis &amp; Incident Response • 2026</p>
         </footer>
     </main>
+
+    <!-- Welcome ("Hello") Pop-Up Card -->
+    <aside class="visit-popup welcome-popup" id="welcomePopup" role="dialog" aria-label="Welcome message">
+        <div class="popup-header">
+            <span class="popup-tag">// SESSION_INIT</span>
+            <button type="button" class="popup-close" id="closeWelcomePopup" aria-label="Close welcome message">×</button>
+        </div>
+        <p class="popup-text">Hey, thanks for visiting! Hope you have a good day.</p>
+    </aside>
+
+    <!-- End-of-Page ("Goodbye") Pop-Up Card -->
+    <aside class="visit-popup goodbye-popup" id="goodbyePopup" role="dialog" aria-label="End of page message">
+        <div class="popup-header">
+            <span class="popup-tag">// END_OF_FEED</span>
+            <button type="button" class="popup-close" id="closeGoodbyePopup" aria-label="Close end of page message">×</button>
+        </div>
+        <p class="popup-text">That's all for now — there will be more, and I'm working on it now.</p>
+    </aside>
 
     <!-- Toast Notification for Copy Actions -->
     <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
@@ -555,7 +573,7 @@
         });
     </script>
 
-    <!-- Scroll Depth Parallax, Progress Bar, Section Reveal & Top-Right Nav Highlight Script -->
+    <!-- Scroll Depth Parallax, Progress Bar, Section Reveal & Sticky Top-Right Nav Highlight Script -->
     <script>
         (function () {
             const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -578,7 +596,7 @@
                 if (!trackedSections.length || !navLinks.length) return;
 
                 const scrollPos = window.scrollY || window.pageYOffset || 0;
-                const triggerOffset = 180;
+                const triggerOffset = 150;
                 let currentId = trackedSections[0].id;
 
                 if (scrollPos + window.innerHeight >= document.documentElement.scrollHeight - 40) {
@@ -650,6 +668,80 @@
         })();
     </script>
 
+    <!-- Welcome & End-of-Page Pop-Ups Script -->
+    <script>
+        (function () {
+            const welcomePopup = document.getElementById("welcomePopup");
+            const closeWelcome = document.getElementById("closeWelcomePopup");
+            const goodbyePopup = document.getElementById("goodbyePopup");
+            const closeGoodbye = document.getElementById("closeGoodbyePopup");
+            const footer = document.getElementById("siteFooter");
+
+            let welcomeDismissed = false;
+            let goodbyeShown = false;
+            let welcomeAutoHide = null;
+            let goodbyeAutoHide = null;
+
+            function hideWelcome() {
+                if (!welcomePopup) return;
+                welcomePopup.classList.remove("show");
+                clearTimeout(welcomeAutoHide);
+            }
+
+            function hideGoodbye() {
+                if (!goodbyePopup) return;
+                goodbyePopup.classList.remove("show");
+                clearTimeout(goodbyeAutoHide);
+            }
+
+            if (closeWelcome) {
+                closeWelcome.addEventListener("click", () => {
+                    welcomeDismissed = true;
+                    hideWelcome();
+                });
+            }
+
+            if (closeGoodbye) {
+                closeGoodbye.addEventListener("click", hideGoodbye);
+            }
+
+            window.addEventListener("DOMContentLoaded", () => {
+                setTimeout(() => {
+                    if (!welcomeDismissed && welcomePopup) {
+                        welcomePopup.classList.add("show");
+                        welcomeAutoHide = setTimeout(hideWelcome, 7000);
+                    }
+                }, 600);
+            });
+
+            function triggerGoodbye() {
+                if (goodbyeShown || !goodbyePopup) return;
+                goodbyeShown = true;
+                hideWelcome();
+                goodbyePopup.classList.add("show");
+                goodbyeAutoHide = setTimeout(hideGoodbye, 8000);
+            }
+
+            if (footer && typeof IntersectionObserver !== "undefined") {
+                const footerObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            triggerGoodbye();
+                        }
+                    });
+                }, { threshold: 0.25 });
+                footerObserver.observe(footer);
+            }
+
+            window.addEventListener("scroll", () => {
+                const nearBottom = (window.scrollY + window.innerHeight) >= (document.documentElement.scrollHeight - 40);
+                if (nearBottom) {
+                    triggerGoodbye();
+                }
+            }, { passive: true });
+        })();
+    </script>
+
     <!-- Interactive Lab Filters, Case Notes & Stack-to-Matrix Highlight Script -->
     <script>
         (function () {
@@ -666,7 +758,6 @@
                 }, 2400);
             }
 
-            // 1. Copy Email
             const copyBtn = document.getElementById("copyEmailBtn");
             if (copyBtn) {
                 copyBtn.addEventListener("click", () => {
@@ -681,7 +772,6 @@
                 });
             }
 
-            // 2. Project Filter Buttons
             const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
             const projectCards = Array.from(document.querySelectorAll("#projects .project-card"));
             const filterCount = document.getElementById("projectFilterCount");
@@ -704,7 +794,6 @@
                 });
             });
 
-            // 3. Expandable Case Notes
             const noteToggles = Array.from(document.querySelectorAll(".notes-toggle"));
             noteToggles.forEach(toggle => {
                 toggle.addEventListener("click", () => {
@@ -719,7 +808,6 @@
                 });
             });
 
-            // 4. Click Tool Pill -> Highlight Technology Matrix Box
             const pills = Array.from(document.querySelectorAll(".tool-pill"));
             const matrixBoxes = Array.from(document.querySelectorAll(".matrix-box"));
             const matrixStatus = document.getElementById("matrixHighlightStatus");
