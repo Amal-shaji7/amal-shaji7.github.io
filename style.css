@@ -7,6 +7,7 @@
     --accent-violet: #818cf8;
     --text-main: #f8fafc;
     --text-muted: #94a3b8;
+    --scroll-y: 0px;
 }
 
 *,
@@ -31,17 +32,19 @@ body {
     line-height: 1.6;
 }
 
-/* 1. Subtle Cybersecurity Grid Pattern */
+/* 1. Subtle Cybersecurity Grid Pattern with Scroll Depth */
 .tech-grid {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    height: 100%;
+    height: 120%;
     background-image:
         linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
     background-size: 48px 48px;
+    transform: translate3d(0, var(--scroll-y, 0px), 0);
+    will-change: transform;
     z-index: 0;
     pointer-events: none;
     mask-image: radial-gradient(circle at 50% 20%, black 40%, transparent 80%);
@@ -59,12 +62,14 @@ body {
     pointer-events: none;
 }
 
-/* 3. Radial Security Glows */
+/* 3. Radial Security Glows with Scroll Depth */
 .radial-glow {
     position: absolute;
     border-radius: 50%;
     filter: blur(140px);
     pointer-events: none;
+    transform: translate3d(0, var(--scroll-y, 0px), 0);
+    will-change: transform;
     z-index: 0;
 }
 
@@ -298,13 +303,33 @@ body::after {
     border: 1px dashed rgba(56, 189, 248, 0.45);
 }
 
-/* Section Blocks */
+/* Section Blocks & Scroll Depth Reveal */
 .section-block {
-    margin-bottom: 90px;
+    margin-bottom: 96px;
+    scroll-margin-top: 32px;
 }
 
+.depth-reveal {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.depth-reveal.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+/* Centered Section Headers with Depth */
 .section-header {
-    margin-bottom: 30px;
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 38px;
+    padding: 18px 24px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.05) 100%);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.16);
+    box-shadow: 0 12px 30px -18px rgba(0, 0, 0, 0.75);
 }
 
 .section-tag {
@@ -312,15 +337,23 @@ body::after {
     font-size: 0.75rem;
     color: var(--accent-blue);
     letter-spacing: 1.5px;
-    display: block;
+    display: inline-block;
     margin-bottom: 8px;
+    transform: translate3d(0, var(--scroll-y, 0px), 0);
 }
 
 .section-header h2 {
-    font-size: 2rem;
+    font-size: 2.05rem;
     font-weight: 600;
     letter-spacing: -0.02em;
     color: #fff;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.6;
 }
 
 /* About Section & Bento Grid */
@@ -482,7 +515,6 @@ body::after {
     background: rgba(7, 11, 20, 0.85);
 }
 
-.project-media svg,
 .project-media img {
     display: block;
     width: 100%;
@@ -491,7 +523,6 @@ body::after {
     transition: transform 0.35s ease;
 }
 
-.card.project-card:hover .project-media svg,
 .card.project-card:hover .project-media img {
     transform: scale(1.04);
 }
@@ -561,6 +592,7 @@ body::after {
 
 .card-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 16px;
     margin-top: auto;
 }
@@ -736,6 +768,22 @@ body::after {
     width: 100%;
 }
 
+/* Role-Specific Resumes Section */
+.resumes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.resume-card {
+    height: 100%;
+}
+
+.resume-dl-btn {
+    width: 100%;
+}
+
 /* Floating Back-to-Top Button */
 #topBtn {
     display: none;
@@ -776,7 +824,8 @@ footer {
 @media (max-width: 850px) {
     .about-bento-grid,
     #projects .bento-grid,
-    .projects-grid {
+    .projects-grid,
+    .resumes-grid {
         grid-template-columns: 1fr;
     }
 }
@@ -811,6 +860,14 @@ footer {
         grid-template-columns: 1fr;
     }
 
+    .section-header {
+        padding: 14px 16px;
+    }
+
+    .section-header h2 {
+        font-size: 1.65rem;
+    }
+
     .project-media {
         height: 165px;
     }
@@ -825,36 +882,20 @@ footer {
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-.card.project-card {
-    padding: 0;
-    overflow: hidden;
-    justify-content: flex-start;
-}
+    .depth-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 
-.project-media {
-    width: 100%;
-    height: 185px;
-    overflow: hidden;
-    border-bottom: 1px solid var(--border-color);
-    background: rgba(7, 11, 20, 0.85);
-}
-
-.project-media img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.35s ease;
-}
-
-.card.project-card:hover .project-media img {
-    transform: scale(1.04);
-}
-
-.project-body {
-    padding: 24px 28px 28px;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+    .tech-grid,
+    .radial-glow,
+    .section-tag {
+        transform: none;
+    }
 }
