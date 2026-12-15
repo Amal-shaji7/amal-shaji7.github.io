@@ -678,23 +678,26 @@ body::after {
     transform: translateY(-2px);
 }
 
-/* Interactive 3D Icon Cloud */
+/* Full-Width Rectangular Interactive 3D Icon Cloud */
 .sphere-wrapper {
     margin-top: 28px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    width: 100%;
+    padding: 18px;
+    border-radius: 18px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 #icon-cloud-container {
     width: 100%;
-    display: flex;
-    justify-content: center;
+    display: block;
 }
 
 #iconCanvas {
-    max-width: 100%;
-    height: auto;
+    display: block;
+    width: 100%;
 }
 
 /* Floating Back-to-Top Button */
@@ -770,5 +773,10 @@ footer {
 
     .about-content-grid {
         grid-template-columns: 1fr;
+    }
+
+    .sphere-wrapper {
+        padding: 12px;
+        border-radius: 14px;
     }
 }
