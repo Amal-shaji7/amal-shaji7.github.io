@@ -31,7 +31,7 @@
                     <a href="#home" data-section="home" class="active">Home</a>
                     <a href="#about" data-section="about">About</a>
                     <a href="#projects" data-section="projects">Projects</a>
-                    <a href="#certifications" data-section="certifications">Certifications</a>
+                    <a href="#certifications" data-section="certifications">Credentials</a>
                     <a href="#skills" data-section="skills">Skills</a>
                     <a href="#resumes" data-section="resumes">Resumes</a>
                 </nav>
@@ -58,12 +58,12 @@
                     <span class="metric-label">IDS Precision (CICIDS2017 &amp; CICIDS2019)</span>
                 </div>
                 <div class="metric-item">
-                    <span class="metric-value">2 BOTSv3 Hunts</span>
-                    <span class="metric-label">CloudTrail &amp; Web Exploit Triage</span>
+                    <span class="metric-value">MSc Distinction</span>
+                    <span class="metric-label">Cybersecurity &amp; Pen Testing · Security+</span>
                 </div>
                 <div class="metric-item">
-                    <span class="metric-value">Security+ Active</span>
-                    <span class="metric-label">CompTIA Verified (2026)</span>
+                    <span class="metric-value">AI SOAR &amp; Hunts</span>
+                    <span class="metric-label">n8n Phishing Triage &amp; BOTSv3 Splunk</span>
                 </div>
             </div>
 
@@ -140,7 +140,7 @@
                 <span class="ghost-title" aria-hidden="true">Projects</span>
                 <span class="section-tag">02 // PORTFOLIO</span>
                 <h2>Featured Security Labs</h2>
-                <p class="section-subtitle">Hands-on intrusion detection, SIEM threat hunting, incident triage, and attack telemetry investigations.</p>
+                <p class="section-subtitle">Hands-on intrusion detection, AI phishing automation, SIEM threat hunting, and incident triage investigations.</p>
             </div>
 
             <!-- Interactive Lab Filter Bar -->
@@ -150,8 +150,9 @@
                     <button type="button" class="filter-btn" data-filter="ml-ids">Threat Detection &amp; ML</button>
                     <button type="button" class="filter-btn" data-filter="siem">Splunk &amp; SIEM</button>
                     <button type="button" class="filter-btn" data-filter="triage">Incident Triage</button>
+                    <button type="button" class="filter-btn" data-filter="automation">SOAR &amp; Automation</button>
                 </div>
-                <span class="filter-count" id="projectFilterCount">Showing 4 of 4 labs</span>
+                <span class="filter-count" id="projectFilterCount">Showing 5 of 5 labs</span>
             </div>
             
             <div class="bento-grid">
@@ -285,16 +286,48 @@
                     </div>
                 </div>
 
+                <!-- LAB_05 -->
+                <div class="card project-card accent-emerald" data-category="automation">
+                    <div class="project-media">
+                        <img src="image/lab-phishing.jpg" alt="Hooked phishing email flowing through automated workflow nodes and an AI processor into a security verdict shield">
+                    </div>
+                    <div class="project-body">
+                        <div class="card-top">
+                            <span class="card-domain">SOAR &amp; AI PHISHING TRIAGE</span>
+                            <span class="card-id">LAB_05</span>
+                        </div>
+                        <h3>AI-Assisted Phishing Triage Automation</h3>
+                        <p class="tools-used"><strong>Tools:</strong> n8n, Ollama (Local LLM), Python, VirusTotal, AbuseIPDB, Threat Intel</p>
+                        <div class="spec-strip">
+                            <span><strong>Orchestration:</strong> n8n Workflow</span>
+                            <span><strong>Analysis:</strong> Local LLM + IoC Enrichment</span>
+                        </div>
+                        <p class="description">
+                            Built an end-to-end automated phishing triage pipeline using n8n and local AI (Ollama) to ingest suspicious emails, extract headers, URLs, and attachments, enrich indicators against threat intelligence feeds, and generate structured analyst triage verdicts to accelerate SOC response.
+                        </p>
+                        <div class="case-notes" id="notes-lab-05" hidden>
+                            <ul>
+                                <li>Automated email parsing, header/authentication checks, and indicator extraction inside n8n.</li>
+                                <li>Combined threat intel reputation lookups with local LLM reasoning to produce consistent triage summaries.</li>
+                            </ul>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/Amal-shaji7/phishing-triage-n8n" target="_blank" rel="noopener noreferrer" class="link-item">GitHub Repository →</a>
+                            <button type="button" class="link-item secondary-link notes-toggle" data-target="notes-lab-05" aria-expanded="false">+ Case Notes</button>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </section>
 
-        <!-- Certifications and Credentials Section -->
+        <!-- Certifications and Academic Credentials Section -->
         <section id="certifications" class="section-block depth-reveal">
             <div class="section-header">
-                <span class="ghost-title" aria-hidden="true">Certifications</span>
-                <span class="section-tag">03 // VALIDATION</span>
-                <h2>Certifications &amp; Credentials</h2>
-                <p class="section-subtitle">Verified foundational security credential supporting enterprise defense and risk management.</p>
+                <span class="ghost-title" aria-hidden="true">Credentials</span>
+                <span class="section-tag">03 // VALIDATION &amp; EDUCATION</span>
+                <h2>Certifications &amp; Education</h2>
+                <p class="section-subtitle">Industry security certification alongside postgraduate cybersecurity and undergraduate forensic science degrees.</p>
             </div>
 
             <div class="certs-grid">
@@ -309,6 +342,30 @@
                         Validated foundational baseline skills required to perform core security functions, secure enterprise networks, and manage operational risk management.
                     </p>
                     <a href="https://www.credly.com/earner/earned/badge/4dffb096-555a-4451-aa4b-2821615067e8" target="_blank" rel="noopener noreferrer" class="verify-link">Verify Credential (Credly) →</a>
+                </div>
+
+                <div class="cert-card accent-cyan">
+                    <div class="cert-meta">
+                        <span class="cert-issuer">Middlesex University, London</span>
+                        <span class="cert-date">Passed with Distinction</span>
+                    </div>
+                    <h3>MSc in Cybersecurity with Pen Testing</h3>
+                    <p class="cert-validation">
+                        Postgraduate specialization covering network defense, penetration testing methodologies, threat analysis, and machine-learning-driven intrusion detection research.
+                    </p>
+                    <span class="verify-link degree-badge">Postgraduate Degree • Distinction</span>
+                </div>
+
+                <div class="cert-card accent-violet">
+                    <div class="cert-meta">
+                        <span class="cert-issuer">Amity University, UP</span>
+                        <span class="cert-date">Honors Degree</span>
+                    </div>
+                    <h3>BSc (Hons) in Forensic Science</h3>
+                    <p class="cert-validation">
+                        Undergraduate training in digital evidence handling, investigative methodology, chain-of-custody discipline, and root-cause artifact reconstruction.
+                    </p>
+                    <span class="verify-link degree-badge">Undergraduate Degree • Honors</span>
                 </div>
 
             </div>
@@ -347,7 +404,7 @@
 
                 <div class="matrix-box" data-matrix-key="scripting">
                     <h4>Scripting &amp; Automation</h4>
-                    <p>Python, Bash, PowerShell, GitHub, n8n workflow automation, Ollama AI-assisted phishing workflows.</p>
+                    <p>Python, Bash, PowerShell, GitHub, n8n workflow automation, Ollama AI-assisted phishing triage.</p>
                 </div>
 
                 <div class="matrix-box" data-matrix-key="intel">
@@ -526,7 +583,7 @@
                     <h3>SOC Analyst Resume</h3>
                     <p class="tools-used"><strong>Focus:</strong> Splunk / Elastic / Wazuh, Alert Triage, Packet Forensics, MITRE ATT&amp;CK</p>
                     <p class="description">
-                        Tailored for Tier-1/Tier-2 SOC and threat hunting roles—emphasizing BOTSvh investigations, SPL queries, Wireshark/Sysmon timeline reconstruction, IoC validation, and incident escalation.
+                        Tailored for Tier-1/Tier-2 SOC and threat hunting roles—emphasizing BOTSv3 investigations, SPL queries, Wireshark/Sysmon timeline reconstruction, IoC validation, and incident escalation.
                     </p>
                     <div class="card-links">
                         <a href="resumes/soc-analyst-resume.pdf" class="btn secondary resume-dl-btn" download="Amal_Shaji_SOC_Analyst_Resume.pdf">Download SOC Analyst CV ↓</a>
@@ -556,7 +613,7 @@
             <span class="popup-tag">// END_OF_FEED</span>
             <button type="button" class="popup-close" id="closeGoodbyePopup" aria-label="Close end of page message">×</button>
         </div>
-        <p class="popup-text">That's all for now — there will be more, and I'm working on it now.</p>
+        <p class="popup-text">That's all for now. There will be more, and I'm working on it.</p>
     </aside>
 
     <!-- Toast Notification for Copy Actions -->
