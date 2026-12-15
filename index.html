@@ -6,6 +6,167 @@
     <title>Cybersecurity Operations & Threat Analysis Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Top-right navigation layout */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-left: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: opacity 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.85;
+        }
+
+        /* Secondary / Resume button in hero */
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .btn.secondary {
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.04);
+            text-decoration: none;
+            transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+        }
+
+        .btn.secondary:hover {
+            transform: scale(1.04);
+            border-color: rgba(255, 255, 255, 0.5);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* Pill-badge Tools & Platforms strip */
+        .tools-panel {
+            margin-top: 28px;
+            padding: 22px;
+            border-radius: 14px;
+            background: rgba(18, 18, 22, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+        }
+
+        .tools-panel-title {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+            opacity: 0.85;
+        }
+
+        .tools-pill-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tool-pill {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .tool-pill:hover {
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.35);
+        }
+
+        /* Interactive 3D Icon Cloud */
+        .sphere-wrapper {
+            margin-top: 28px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #icon-cloud-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        #iconCanvas {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Floating Back-to-Top Button */
+        #topBtn {
+            display: none;
+            position: fixed;
+            bottom: 28px;
+            right: 24px;
+            z-index: 999;
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(20, 20, 26, 0.9);
+            color: #ffffff;
+            font-size: 18px;
+            cursor: pointer;
+            backdrop-filter: blur(8px);
+            transition: transform 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
+        }
+
+        #topBtn:hover {
+            transform: translateY(-3px);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .nav-right {
+                width: 100%;
+                justify-content: space-between;
+                margin-left: 0;
+                margin-top: 10px;
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+
+            .nav-links {
+                gap: 14px;
+                flex-wrap: wrap;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -18,93 +179,99 @@
     <main class="container">
         
         <!-- Header / Navbar -->
-        <header class="navbar">
+        <header class="navbar" id="home">
             <div class="logo">
                 <span class="prompt">//</span> SECURITY_OPS
             </div>
-            <nav class="nav-links">
-                <a href="#projects">Projects</a>
-                <a href="#certifications">Certifications</a>
-                <a href="#skills">Skills</a>
-            </nav>
-            <div class="system-status">
-                <span class="status-dot"></span>
-                <span class="status-text">SYSTEM_STATUS: SECURE</span>
+
+            <div class="nav-right">
+                <nav class="nav-links" aria-label="Primary Navigation">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#certifications">Certifications</a>
+                    <a href="#skills">Skills</a>
+                </nav>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">SYSTEM_STATUS: SECURE</span>
+                </div>
             </div>
         </header>
 
         <!-- Premium Hero Section with Integrated Personal Intro -->
         <section class="hero">
-            <div class="badge">DEFENSIVE ENGINEERING & THREAT INTELLIGENCE</div>
-            <h1>Securing Modern Infrastructure & Threat Vectors.</h1>
+            <div class="badge">DEFENSIVE ENGINEERING &amp; THREAT INTELLIGENCE</div>
+            <h1>Securing Modern Infrastructure &amp; Threat Vectors.</h1>
             <p class="bio">
                 I am a dedicated cybersecurity professional focused on operational threat intelligence, log analysis, and defensive engineering. I approach security through systematic risk analysis, bridging high-level threat frameworks with hands-on incident triage and automation.
             </p>
-      <!-- Interactive Profile Buttons -->
+
+            <!-- Interactive Profile Buttons -->
             <div class="hero-profile-buttons">
-                <a href="https://linkedin.com/in/amal-shaji7" target="_blank" class="profile-btn">LinkedIn</a>
-                <a href="https://credly.com/users/amal-shaji7" target="_blank" class="profile-btn">Credly</a>
-                <a href="https://tryhackme.com/p/amal.shaji7" target="_blank" class="profile-btn">TryHackMe</a>
-                <a href="amal.shajipss1@gmail.com" class="profile-btn">Email</a>
+                <a href="https://linkedin.com/in/amal-shaji7" target="_blank" rel="noopener noreferrer" class="profile-btn">LinkedIn</a>
+                <a href="https://credly.com/users/amal-shaji7" target="_blank" rel="noopener noreferrer" class="profile-btn">Credly</a>
+                <a href="https://tryhackme.com/p/amal.shaji7" target="_blank" rel="noopener noreferrer" class="profile-btn">TryHackMe</a>
+                <a href="mailto:amal.shajipss1@gmail.com" class="profile-btn">Email</a>
             </div>
-           
 
             <div class="hero-actions">
-                <a href="https://github.com/Amal-shaji7" target="_blank" class="btn primary">View All Projects</a>
-                
+                <a href="https://github.com/Amal-shaji7" target="_blank" rel="noopener noreferrer" class="btn primary">View All Projects</a>
+                <!-- Replace "#" below with your direct resume PDF / Google Drive link -->
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn secondary" download>Download Resume</a>
             </div>
-      
         </section>
 
         <!-- Behind the Screen / About Me Section -->
-    <section id="about" class="section-block">
-        <div class="section-header">
-            <span class="section-tag">01 // ABOUT ME! </span>
-            <h2>Behind the Screen</h2>
-        </div>
-
-        <div class="about-bento-grid">
-        
-        <!-- LEFT COLUMN: Tall Card (Why Cybersecurity?) -->
-            <div class="card narrative-card card-tall">
-                <h3>Why Cybersecurity?</h3>
-                <p class="description">
-                Every great puzzle starts with an impossible ending. For me, that realization began with magic and sleight of hand. Growing up, I loved card magic and puzzles, and I learned a secret from them: if a card ends up somewhere it has no business being, it was always there. That wasn't just the end of the act, but where the routine actually started from.
-                </p>
-                <p class="description">
-                True reverse engineering isn’t guessing; it’s standing at the final endpoint and walking backward to find the origin. That compulsion to trace a footprint from end to start naturally shaped my path, leading me to a Bachelor’s in Forensics, where digital evidence completely captured my mind, and later to a Master’s in Cybersecurity.
-                </p>
-                <p class="description">
-                Today, I look at digital threats through that exact lens. Whether I’m analyzing an anomalous packet or a compromised host, I treat the final artifact like that misplaced card, tracing the path backward until the root vector is laid bare. Driven by a fierce curiosity, I see security not as a compliance checklist, but as the ultimate, unfolding puzzle.
-                </p>
+        <section id="about" class="section-block">
+            <div class="section-header">
+                <span class="section-tag">01 // ABOUT ME!</span>
+                <h2>Behind the Screen</h2>
             </div>
 
-        <!-- RIGHT COLUMN: Stacked Cards -->
-            <div class="about-stack-right">
+            <div class="about-bento-grid">
             
-            <!-- Top Right Card -->
-                <div class="card narrative-card">
-                    <h3>What I'm Focusing On Right Now</h3>
+                <!-- LEFT COLUMN: Tall Card (Why Cybersecurity?) -->
+                <div class="card narrative-card card-tall">
+                    <h3>Why Cybersecurity?</h3>
                     <p class="description">
-                    Most days, you’ll find me tinkering in local homelabs or working through hands-on investigative scenarios.
+                        Every great puzzle starts with an impossible ending. For me, that realization began with magic and sleight of hand. Growing up, I loved card magic and puzzles, and I learned a secret from them: if a card ends up somewhere it has no business being, it was always there. That wasn't just the end of the act, but where the routine actually started from.
                     </p>
                     <p class="description">
-                    Whether I'm digging through log files, breaking down a strange packet, or testing security workflows, it’s less about chasing metrics and more about that quiet satisfaction of following a trail until it makes sense. I just genuinely enjoy figuring out how things work.
+                        True reverse engineering isn’t guessing; it’s standing at the final endpoint and walking backward to find the origin. That compulsion to trace a footprint from end to start naturally shaped my path, leading me to a Bachelor’s in Forensics, where digital evidence completely captured my mind, and later to a Master’s in Cybersecurity.
+                    </p>
+                    <p class="description">
+                        Today, I look at digital threats through that exact lens. Whether I’m analyzing an anomalous packet or a compromised host, I treat the final artifact like that misplaced card, tracing the path backward until the root vector is laid bare. Driven by a fierce curiosity, I see security not as a compliance checklist, but as the ultimate, unfolding puzzle.
                     </p>
                 </div>
 
-            <!-- Bottom Right Card -->
-                <div class="card narrative-card">
-                    <h3>Beyond the Terminal</h3>
-                    <p class="description">
-                    Balance is everything. Whether I’m working out, experimenting in the kitchen, meditating to clear the noise, or getting lost in a good book, stepping away from the screen keeps me grounded. I’ve found that the best mental clarity often happens when you give yourself space to breathe, keeping your perspective sharp for whatever puzzle comes next.
-                    </p>
+                <!-- RIGHT COLUMN: Stacked Cards -->
+                <div class="about-stack-right">
+                
+                    <!-- Top Right Card -->
+                    <div class="card narrative-card">
+                        <h3>What I'm Focusing On Right Now</h3>
+                        <p class="description">
+                            Most days, you’ll find me tinkering in local homelabs or working through hands-on investigative scenarios.
+                        </p>
+                        <p class="description">
+                            Whether I'm digging through log files, breaking down a strange packet, or testing security workflows, it’s less about chasing metrics and more about that quiet satisfaction of following a trail until it makes sense. I just genuinely enjoy figuring out how things work.
+                        </p>
+                    </div>
+
+                    <!-- Bottom Right Card -->
+                    <div class="card narrative-card">
+                        <h3>Beyond the Terminal</h3>
+                        <p class="description">
+                            Balance is everything. Whether I’m working out, experimenting in the kitchen, meditating to clear the noise, or getting lost in a good book, stepping away from the screen keeps me grounded. I’ve found that the best mental clarity often happens when you give yourself space to breathe, keeping your perspective sharp for whatever puzzle comes next.
+                        </p>
+                    </div>
+
                 </div>
 
             </div>
-
-        </div>
-    </section>
+        </section>
         
         <!-- 1. Featured Projects Case-Study Cards -->
         <section id="projects" class="section-block">
@@ -117,7 +284,7 @@
                 
                 <div class="card">
                     <div class="card-top">
-                        <span class="card-domain">THREAT DETECTION & ML</span>
+                        <span class="card-domain">THREAT DETECTION &amp; ML</span>
                         <span class="card-id">LAB_01</span>
                     </div>
                     <h3>Advanced Intrusion Detection System</h3>
@@ -126,28 +293,29 @@
                         Engineered machine learning ensemble models on enterprise network traffic datasets, achieving 99% precision in detecting anomalous behavior and zero-day packet signatures.
                     </p>
                     <div class="card-links">
-                        <a href="https://github.com/Amal-shaji7/msc-ids-dissertation" target="_blank" class="link-item">GitHub Repository →</a>
+                        <a href="https://github.com/Amal-shaji7/msc-ids-dissertation" target="_blank" rel="noopener noreferrer" class="link-item">GitHub Repository →</a>
                         <a href="#" class="link-item secondary-link">Full Report</a>
                     </div>
                 </div>
 
                 <div class="card">
                     <div class="card-top">
-                        <span class="card-domain">THREAT HUNTING & CLOUD SIEM</span>
+                        <span class="card-domain">THREAT HUNTING &amp; CLOUD SIEM</span>
                         <span class="card-id">LAB_02</span>
                     </div>
                     <h3>BOTSv3 AWS CloudTrail Threat Hunt</h3>
-                    <p class="tools-used"><strong>Tools:</strong> Splunk, Docker, BOTSv3, SPL, MITRE ATT&CK</p>
+                    <p class="tools-used"><strong>Tools:</strong> Splunk, Docker, BOTSv3, SPL, MITRE ATT&amp;CK</p>
                     <p class="description">
-                       Deployed Splunk inside a Docker container to ingest and analyze the Boss of the SOC v3 (BOTSv3) dataset, focusing heavily on AWS CloudTrail telemetry. Formulated a targeted threat hunting hypothesis to track unauthorized cloud access, successfully uncovering the threat actor’s operational footprint, compromised username, and malicious session tokens. Concluded the investigation with actionable cloud security recommendations and a fully documented technical walkthrough.
+                        Deployed Splunk inside a Docker container to ingest and analyze the Boss of the SOC v3 (BOTSv3) dataset, focusing heavily on AWS CloudTrail telemetry. Formulated a targeted threat hunting hypothesis to track unauthorized cloud access, successfully uncovering the threat actor’s operational footprint, compromised username, and malicious session tokens. Concluded the investigation with actionable cloud security recommendations and a fully documented technical walkthrough.
+                    </p>
                     <div class="card-links">
-                        <a href="https://github.com/Amal-shaji7/soc-splunk-botsv3" target="_blank" class="link-item">GitHub Repository →</a>
+                        <a href="https://github.com/Amal-shaji7/soc-splunk-botsv3" target="_blank" rel="noopener noreferrer" class="link-item">GitHub Repository →</a>
                     </div>
                 </div>
 
                 <div class="card">
                     <div class="card-top">
-                        <span class="card-domain">SECURITY OPERATIONS & TRIAGE</span>
+                        <span class="card-domain">SECURITY OPERATIONS &amp; TRIAGE</span>
                         <span class="card-id">LAB_03</span>
                     </div>
                     <h3>Tempest - THM SOC Challenge</h3>
@@ -156,22 +324,22 @@
                         Conducted a hands-on security operations investigation within a simulated enterprise environment, focusing on end-to-end incident triage. Analyzed multi-source telemetry—including endpoint logs and network traffic—to reconstruct an attacker's lifecycle. Traced anomalous artifacts backward from the final host impact to uncover the initial access vector, validate indicator of compromise (IOC) timelines, and document the root cause.
                     </p>
                     <div class="card-links">
-                        <a href="https://github.com/Amal-shaji7/thm-tempest-investigation" target="_blank" class="link-item">GitHub Repository →</a>
+                        <a href="https://github.com/Amal-shaji7/thm-tempest-investigation" target="_blank" rel="noopener noreferrer" class="link-item">GitHub Repository →</a>
                     </div>
                 </div>
 
-                   <div class="card">
+                <div class="card">
                     <div class="card-top">
                         <span class="card-domain">WEB-LAYER EXPLOIT INVESTIGATION</span>
                         <span class="card-id">LAB_04</span>
                     </div>
                     <h3>BOTSv3 Web Traffic Threat Hunt</h3>
-                    <p class="tools-used"><strong>Tools:</strong>Splunk, Docker, BOTSv3, SPL, MITRE ATT&CK, VirusTotal, AbuseIPDB</p>
+                    <p class="tools-used"><strong>Tools:</strong> Splunk, Docker, BOTSv3, SPL, MITRE ATT&amp;CK, VirusTotal, AbuseIPDB</p>
                     <p class="description">
-                        An exploratory, hypothesis-free threat hunt against BOTSv3 web traffic, using SPL to trace an anomalous scripted actor into a coordinated exploit campaign spanning four attack attempts across three internal hosts. Delivered vs. executed activity was rigorously verified against C2 infrastructure, with findings mapped to MITRE ATT&CK (T1595, T1190, T1105).
+                        An exploratory, hypothesis-free threat hunt against BOTSv3 web traffic, using SPL to trace an anomalous scripted actor into a coordinated exploit campaign spanning four attack attempts across three internal hosts. Delivered vs. executed activity was rigorously verified against C2 infrastructure, with findings mapped to MITRE ATT&amp;CK (T1595, T1190, T1105).
                     </p>
                     <div class="card-links">
-                        <a href="https://github.com/Amal-shaji7/soc_botsv3_web_exploit_hunt" target="_blank" class="link-item">GitHub Repository →</a>
+                        <a href="https://github.com/Amal-shaji7/soc_botsv3_web_exploit_hunt" target="_blank" rel="noopener noreferrer" class="link-item">GitHub Repository →</a>
                     </div>
                 </div>
 
@@ -182,7 +350,7 @@
         <section id="certifications" class="section-block">
             <div class="section-header">
                 <span class="section-tag">02 // VALIDATION</span>
-                <h2>Certifications & Credentials</h2>
+                <h2>Certifications &amp; Credentials</h2>
             </div>
 
             <div class="certs-grid">
@@ -196,7 +364,7 @@
                     <p class="cert-validation">
                         Validated foundational baseline skills required to perform core security functions, secure enterprise networks, and manage operational risk management.
                     </p>
-                    <a href="https://www.credly.com/earner/earned/badge/4dffb096-555a-4451-aa4b-2821615067e8" target="_blank" class="verify-link">Verify Credential (Credly) →</a>
+                    <a href="https://www.credly.com/earner/earned/badge/4dffb096-555a-4451-aa4b-2821615067e8" target="_blank" rel="noopener noreferrer" class="verify-link">Verify Credential (Credly) →</a>
                 </div>
 
                 <div class="cert-card">
@@ -244,34 +412,141 @@
                 </div>
 
                 <div class="matrix-box">
-                    <h4>Programming & Scripting</h4>
+                    <h4>Programming &amp; Scripting</h4>
                     <p>Python automation scripting, Bash automation, PowerShell parsing, SQL data queries.</p>
                 </div>
 
                 <div class="matrix-box">
-                    <h4>Platforms & Environments</h4>
+                    <h4>Platforms &amp; Environments</h4>
                     <p>Linux (Ubuntu/RHEL) systems administration, Windows Server hardening, Active Directory.</p>
                 </div>
 
                 <div class="matrix-box full-width">
-                    <h4>Frameworks & Taxonomies</h4>
-                    <p>MITRE ATT&CK matrix mapping, NIST Cybersecurity Framework (CSF), Cyber Kill Chain methodology.</p>
+                    <h4>Frameworks &amp; Taxonomies</h4>
+                    <p>MITRE ATT&amp;CK matrix mapping, NIST Cybersecurity Framework (CSF), Cyber Kill Chain methodology.</p>
                 </div>
 
+            </div>
+
+            <!-- Pill-Badge Tools & Platforms Strip -->
+            <div class="tools-panel">
+                <div class="tools-panel-title">Tools &amp; Platforms Stack</div>
+                <div class="tools-pill-grid">
+                    <span class="tool-pill">Splunk</span>
+                    <span class="tool-pill">Wireshark</span>
+                    <span class="tool-pill">Nmap</span>
+                    <span class="tool-pill">Burp Suite</span>
+                    <span class="tool-pill">Kali Linux</span>
+                    <span class="tool-pill">Python</span>
+                    <span class="tool-pill">Scikit-Learn / XGBoost</span>
+                    <span class="tool-pill">Docker</span>
+                    <span class="tool-pill">AWS CloudTrail / IAM</span>
+                    <span class="tool-pill">Sysmon / CyberChef</span>
+                    <span class="tool-pill">MITRE ATT&amp;CK</span>
+                    <span class="tool-pill">NIST CSF</span>
+                    <span class="tool-pill">OWASP Top 10</span>
+                    <span class="tool-pill">PASTA Threat Modeling</span>
+                    <span class="tool-pill">Linux CLI &amp; Windows</span>
+                </div>
+            </div>
+
+            <!-- Interactive 3D Icon Sphere (TagCanvas) -->
+            <div class="sphere-wrapper">
+                <div id="icon-cloud-container">
+                    <canvas width="320" height="320" id="iconCanvas">
+                        Your browser does not support the canvas element.
+                    </canvas>
+                </div>
+
+                <div id="icon-tags" style="display: none;">
+                    <ul>
+                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/splunk/ffffff" alt="Splunk"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/owasp/000000" alt="OWASP"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/azuredevops/0078D7" alt="Azure"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas"></a></li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <!-- Footer -->
         <footer>
-            <p>Designed for Threat Analysis & Incident Response • 2026</p>
+            <p>Designed for Threat Analysis &amp; Incident Response • 2026</p>
         </footer>
     </main>
+
+    <!-- Floating Back-to-Top Button -->
+    <button onclick="scrollToTop()" id="topBtn" title="Go to top" aria-label="Scroll back to top">↑</button>
 
     <!-- Cursor Spotlight Script -->
     <script>
         document.addEventListener('mousemove', e => {
             document.body.style.setProperty('--mouse-x', `${e.clientX}px`);
             document.body.style.setProperty('--mouse-y', `${e.clientY}px`);
+        });
+    </script>
+
+    <!-- Back-to-Top Script -->
+    <script>
+        const topBtn = document.getElementById("topBtn");
+
+        window.addEventListener("scroll", () => {
+            if (document.body.scrollTop > 120 || document.documentElement.scrollTop > 120) {
+                topBtn.style.display = "block";
+            } else {
+                topBtn.style.display = "none";
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+    </script>
+
+    <!-- Interactive 3D TagCanvas Sphere -->
+    <script src="https://www.goat1000.com/tagcanvas.min.js"></script>
+    <script>
+        window.addEventListener("DOMContentLoaded", function () {
+            try {
+                if (typeof TagCanvas !== "undefined") {
+                    TagCanvas.Start("iconCanvas", "icon-tags", {
+                        textColour: null,
+                        outlineColour: "transparent",
+                        reverse: true,
+                        depth: 0.9,
+                        maxSpeed: 0.06,
+                        minSpeed: 0.005,
+                        shuffleTags: true,
+                        initial: [0.05, -0.02],
+                        decel: 0.98,
+                        zoom: 1.0,
+                        imageMode: "image",
+                        imagePosition: "centre",
+                        imageScale: 0.35,
+                        dragControl: false,
+                        wheelZoom: false,
+                        noSelect: true,
+                        freezeActive: false,
+                        activeCursor: "default",
+                        mouse: true,
+                        clickToFront: 500
+                    });
+                }
+            } catch (e) {
+                console.log("TagCanvas fallback triggered:", e);
+                const container = document.getElementById("icon-cloud-container");
+                if (container) container.style.display = "none";
+            }
         });
     </script>
 </body>
