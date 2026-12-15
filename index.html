@@ -3,170 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cybersecurity Operations & Threat Analysis Portfolio</title>
+    <title>Cybersecurity Operations &amp; Threat Analysis Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* Top-right navigation layout */
-        .navbar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px;
-        }
-
-        .nav-right {
-            display: flex;
-            align-items: center;
-            gap: 24px;
-            margin-left: auto;
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: opacity 0.2s ease, color 0.2s ease;
-        }
-
-        .nav-links a:hover {
-            opacity: 0.85;
-        }
-
-        /* Secondary / Resume button in hero */
-        .hero-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            align-items: center;
-        }
-
-        .btn.secondary {
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            background: rgba(255, 255, 255, 0.04);
-            text-decoration: none;
-            transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
-        }
-
-        .btn.secondary:hover {
-            transform: scale(1.04);
-            border-color: rgba(255, 255, 255, 0.5);
-            background: rgba(255, 255, 255, 0.08);
-        }
-
-        /* Pill-badge Tools & Platforms strip */
-        .tools-panel {
-            margin-top: 28px;
-            padding: 22px;
-            border-radius: 14px;
-            background: rgba(18, 18, 22, 0.78);
-            border: 1px solid rgba(255, 255, 255, 0.09);
-        }
-
-        .tools-panel-title {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.85rem;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            margin-bottom: 14px;
-            opacity: 0.85;
-        }
-
-        .tools-pill-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .tool-pill {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.8rem;
-            padding: 7px 14px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            transition: transform 0.2s ease, border-color 0.2s ease;
-        }
-
-        .tool-pill:hover {
-            transform: translateY(-2px);
-            border-color: rgba(255, 255, 255, 0.35);
-        }
-
-        /* Interactive 3D Icon Cloud */
-        .sphere-wrapper {
-            margin-top: 28px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-        }
-
-        #icon-cloud-container {
-            width: 100%;
-            display: flex;
-            justify-content: center;
-        }
-
-        #iconCanvas {
-            max-width: 100%;
-            height: auto;
-        }
-
-        /* Floating Back-to-Top Button */
-        #topBtn {
-            display: none;
-            position: fixed;
-            bottom: 28px;
-            right: 24px;
-            z-index: 999;
-            width: 42px;
-            height: 42px;
-            border-radius: 10px;
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            background: rgba(20, 20, 26, 0.9);
-            color: #ffffff;
-            font-size: 18px;
-            cursor: pointer;
-            backdrop-filter: blur(8px);
-            transition: transform 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
-        }
-
-        #topBtn:hover {
-            transform: translateY(-3px);
-            border-color: rgba(255, 255, 255, 0.6);
-        }
-
-        @media (max-width: 768px) {
-            .navbar {
-                flex-wrap: wrap;
-            }
-
-            .nav-right {
-                width: 100%;
-                justify-content: space-between;
-                margin-left: 0;
-                margin-top: 10px;
-                gap: 12px;
-                flex-wrap: wrap;
-            }
-
-            .nav-links {
-                gap: 14px;
-                flex-wrap: wrap;
-            }
-        }
-    </style>
 </head>
 <body>
 
@@ -219,7 +58,7 @@
             <div class="hero-actions">
                 <a href="https://github.com/Amal-shaji7" target="_blank" rel="noopener noreferrer" class="btn primary">View All Projects</a>
                 <!-- Replace "#" below with your direct resume PDF / Google Drive link -->
-                <a href="#" target="_blank" rel="noopener noreferrer" class="btn secondary" download>Download Resume</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn secondary download-resume" download>Download Resume</a>
             </div>
         </section>
 
@@ -393,87 +232,161 @@
                 
                 <div class="matrix-box">
                     <h4>Security Operations</h4>
-                    <p>SIEM deployment, alert triage, log analysis, incident response frameworks, EDR telemetry.</p>
+                    <p>Splunk, Elastic, Wazuh, Suricata, Sysmon, alert triage, log analysis, incident response.</p>
                 </div>
 
                 <div class="matrix-box">
-                    <h4>Network Security</h4>
-                    <p>Wireshark, Nmap, firewall configurations, IDS/IPS tuning, packet capture analysis.</p>
+                    <h4>Network &amp; Packet Analysis</h4>
+                    <p>Wireshark, tcpdump, Nmap, OPNsense, Cisco Packet Tracer, packet inspection &amp; segmentation.</p>
                 </div>
 
                 <div class="matrix-box">
-                    <h4>Application Security</h4>
-                    <p>Burp Suite, OWASP Top 10 mitigation, REST API vulnerability testing, secure coding audits.</p>
+                    <h4>Web &amp; Offensive Security</h4>
+                    <p>Burp Suite, OWASP ZAP, Gobuster, Metasploit, Hydra, John the Ripper, OverTheWire.</p>
                 </div>
 
                 <div class="matrix-box">
-                    <h4>Cloud Security</h4>
-                    <p>AWS IAM policy design, Azure configurations, security groups, cloud storage auditing.</p>
+                    <h4>Cloud, OS &amp; Forensics</h4>
+                    <p>AWS CloudTrail, Docker, Kali Linux, Ubuntu, Tails, Windows Server/Client, Active Directory, VirtualBox, Autopsy, CyberChef.</p>
                 </div>
 
                 <div class="matrix-box">
-                    <h4>Programming &amp; Scripting</h4>
-                    <p>Python automation scripting, Bash automation, PowerShell parsing, SQL data queries.</p>
+                    <h4>Scripting &amp; Automation</h4>
+                    <p>Python, Bash, PowerShell, GitHub, n8n workflow automation, Ollama AI-assisted phishing workflows.</p>
                 </div>
 
                 <div class="matrix-box">
-                    <h4>Platforms &amp; Environments</h4>
-                    <p>Linux (Ubuntu/RHEL) systems administration, Windows Server hardening, Active Directory.</p>
+                    <h4>Threat Intel &amp; OSINT</h4>
+                    <p>VirusTotal, AbuseIPDB, Shodan, URLhaus, ThreatFox, MalwareBazaar, ANY.RUN, urlscan.io, dmarcian, PhishTool, WHOIS, DNSChecker, crt.sh.</p>
                 </div>
 
                 <div class="matrix-box full-width">
-                    <h4>Frameworks &amp; Taxonomies</h4>
-                    <p>MITRE ATT&amp;CK matrix mapping, NIST Cybersecurity Framework (CSF), Cyber Kill Chain methodology.</p>
+                    <h4>Frameworks, Analysis &amp; Utilities</h4>
+                    <p>MITRE ATT&amp;CK mapping, quipqiup, WolframAlpha, Obfuscator.io, HashType Identifier.</p>
                 </div>
 
             </div>
 
             <!-- Pill-Badge Tools & Platforms Strip -->
             <div class="tools-panel">
-                <div class="tools-panel-title">Tools &amp; Platforms Stack</div>
+                <div class="tools-panel-title">Tools, Platforms &amp; Threat Intel Stack</div>
                 <div class="tools-pill-grid">
+                    <!-- SIEM & Detection -->
                     <span class="tool-pill">Splunk</span>
+                    <span class="tool-pill">Elastic</span>
+                    <span class="tool-pill">Wazuh</span>
+                    <span class="tool-pill">Suricata</span>
+                    <span class="tool-pill">Sysmon</span>
+                    <!-- Network -->
                     <span class="tool-pill">Wireshark</span>
+                    <span class="tool-pill">tcpdump</span>
                     <span class="tool-pill">Nmap</span>
+                    <span class="tool-pill">OPNsense</span>
+                    <span class="tool-pill">Cisco Packet Tracer</span>
+                    <!-- Offensive & Web -->
                     <span class="tool-pill">Burp Suite</span>
-                    <span class="tool-pill">Kali Linux</span>
-                    <span class="tool-pill">Python</span>
-                    <span class="tool-pill">Scikit-Learn / XGBoost</span>
+                    <span class="tool-pill">OWASP ZAP</span>
+                    <span class="tool-pill">Gobuster</span>
+                    <span class="tool-pill">Metasploit</span>
+                    <span class="tool-pill">Hydra</span>
+                    <span class="tool-pill">John the Ripper</span>
+                    <!-- Cloud, OS & Forensics -->
+                    <span class="tool-pill">AWS CloudTrail</span>
                     <span class="tool-pill">Docker</span>
-                    <span class="tool-pill">AWS CloudTrail / IAM</span>
-                    <span class="tool-pill">Sysmon / CyberChef</span>
+                    <span class="tool-pill">Kali Linux</span>
+                    <span class="tool-pill">Ubuntu</span>
+                    <span class="tool-pill">Tails</span>
+                    <span class="tool-pill">Windows Server / Client</span>
+                    <span class="tool-pill">Active Directory</span>
+                    <span class="tool-pill">VirtualBox</span>
+                    <span class="tool-pill">Autopsy</span>
+                    <span class="tool-pill">CyberChef</span>
+                    <!-- Scripting & Automation -->
+                    <span class="tool-pill">Python</span>
+                    <span class="tool-pill">Bash</span>
+                    <span class="tool-pill">PowerShell</span>
+                    <span class="tool-pill">GitHub</span>
+                    <span class="tool-pill">n8n</span>
+                    <span class="tool-pill">Ollama (AI Phishing)</span>
+                    <!-- Threat Intel, OSINT & Utilities -->
+                    <span class="tool-pill">VirusTotal</span>
+                    <span class="tool-pill">AbuseIPDB</span>
+                    <span class="tool-pill">Shodan</span>
+                    <span class="tool-pill">URLhaus</span>
+                    <span class="tool-pill">ThreatFox</span>
+                    <span class="tool-pill">MalwareBazaar</span>
+                    <span class="tool-pill">ANY.RUN</span>
+                    <span class="tool-pill">urlscan.io</span>
+                    <span class="tool-pill">dmarcian</span>
+                    <span class="tool-pill">PhishTool</span>
+                    <span class="tool-pill">WHOIS</span>
+                    <span class="tool-pill">DNSChecker</span>
+                    <span class="tool-pill">crt.sh</span>
                     <span class="tool-pill">MITRE ATT&amp;CK</span>
-                    <span class="tool-pill">NIST CSF</span>
-                    <span class="tool-pill">OWASP Top 10</span>
-                    <span class="tool-pill">PASTA Threat Modeling</span>
-                    <span class="tool-pill">Linux CLI &amp; Windows</span>
+                    <span class="tool-pill">OverTheWire</span>
+                    <span class="tool-pill">quipqiup</span>
+                    <span class="tool-pill">WolframAlpha</span>
+                    <span class="tool-pill">Obfuscator.io</span>
+                    <span class="tool-pill">HashType Identifier</span>
                 </div>
             </div>
 
-            <!-- Interactive 3D Icon Sphere (TagCanvas) -->
+            <!-- Full-Width Rectangular Interactive 3D Icon Cloud -->
             <div class="sphere-wrapper">
                 <div id="icon-cloud-container">
-                    <canvas width="320" height="320" id="iconCanvas">
+                    <canvas id="iconCanvas">
                         Your browser does not support the canvas element.
                     </canvas>
                 </div>
 
                 <div id="icon-tags" style="display: none;">
                     <ul>
-                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"></a></li>
+                        <!-- Core Tech & OS -->
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/powershell/5391FE" alt="PowerShell"></a></li>
                         <li><a href="#skills"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/splunk/ffffff" alt="Splunk"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker"></a></li>
                         <li><a href="#skills"><img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/owasp/000000" alt="OWASP"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/azuredevops/0078D7" alt="Azure"></a></li>
-                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="Ubuntu"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux / Tails"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/virtualbox/183A61" alt="VirtualBox"></a></li>
+
+                        <!-- SIEM, Network & Offensive -->
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/splunk/ffffff" alt="Splunk"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/elastic/005571" alt="Elastic"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/wazuh/00A9E5" alt="Wazuh"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/opnsense/FF6C00" alt="OPNsense"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/owasp/ffffff" alt="OWASP ZAP"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/metasploit/2596CD" alt="Metasploit"></a></li>
+
+                        <!-- Automation, AI & Intel -->
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/ollama/ffffff" alt="Ollama"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/virustotal/394EFF" alt="VirusTotal"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/shodan/A81C1E" alt="Shodan"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/amazonwebservices/FF9900" alt="AWS CloudTrail"></a></li>
+                        <li><a href="#skills"><img src="https://cdn.simpleicons.org/wolfram/DD1100" alt="WolframAlpha"></a></li>
+
+                        <!-- Custom SVG Badges for Niche Security / Forensics / OSINT Tools -->
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-size='14' font-weight='bold'%3ESURICATA%3C/text%3E%3C/svg%3E" alt="Suricata"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-size='14' font-weight='bold'%3ESYSMON%3C/text%3E%3C/svg%3E" alt="Sysmon"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23818cf8' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23818cf8' font-family='monospace' font-size='14' font-weight='bold'%3ETCPDUMP%3C/text%3E%3C/svg%3E" alt="tcpdump"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23818cf8' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23818cf8' font-family='monospace' font-size='16' font-weight='bold'%3ENMAP%3C/text%3E%3C/svg%3E" alt="Nmap"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23f97316' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f97316' font-family='monospace' font-size='14' font-weight='bold'%3EBURP%3C/text%3E%3C/svg%3E" alt="Burp Suite"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23f97316' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f97316' font-family='monospace' font-size='13' font-weight='bold'%3EGOBUSTER%3C/text%3E%3C/svg%3E" alt="Gobuster"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23ef4444' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23ef4444' font-family='monospace' font-size='15' font-weight='bold'%3EHYDRA%3C/text%3E%3C/svg%3E" alt="Hydra"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23ef4444' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23ef4444' font-family='monospace' font-size='14' font-weight='bold'%3EJOHN%3C/text%3E%3C/svg%3E" alt="John the Ripper"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-size='16' font-weight='bold'%3EWIN AD%3C/text%3E%3C/svg%3E" alt="Windows Server / Active Directory"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%2310b981' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%2310b981' font-family='monospace' font-size='13' font-weight='bold'%3ECYBERCHEF%3C/text%3E%3C/svg%3E" alt="CyberChef"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%2310b981' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%2310b981' font-family='monospace' font-size='14' font-weight='bold'%3EAUTOPSY%3C/text%3E%3C/svg%3E" alt="Autopsy"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23f59e0b' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f59e0b' font-family='monospace' font-size='14' font-weight='bold'%3EABUSEIP%3C/text%3E%3C/svg%3E" alt="AbuseIPDB"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23f59e0b' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f59e0b' font-family='monospace' font-size='14' font-weight='bold'%3EURLHAUS%3C/text%3E%3C/svg%3E" alt="URLhaus"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23f59e0b' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f59e0b' font-family='monospace' font-size='13' font-weight='bold'%3ETHREATFOX%3C/text%3E%3C/svg%3E" alt="ThreatFox"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23f59e0b' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f59e0b' font-family='monospace' font-size='14' font-weight='bold'%3EANY.RUN%3C/text%3E%3C/svg%3E" alt="ANY.RUN"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-size='13' font-weight='bold'%3EATT&amp;CK%3C/text%3E%3C/svg%3E" alt="MITRE ATT&CK"></a></li>
+                        <li><a href="#skills"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%231e293b' stroke='%23818cf8' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23818cf8' font-family='monospace' font-size='13' font-weight='bold'%3ECRT.SH%3C/text%3E%3C/svg%3E" alt="crt.sh"></a></li>
                     </ul>
                 </div>
             </div>
@@ -513,12 +426,36 @@
         }
     </script>
 
-    <!-- Interactive 3D TagCanvas Sphere -->
+    <!-- Full-Width Responsive 3D TagCanvas Cloud -->
     <script src="https://www.goat1000.com/tagcanvas.min.js"></script>
     <script>
-        window.addEventListener("DOMContentLoaded", function () {
-            try {
-                if (typeof TagCanvas !== "undefined") {
+        (function () {
+            let resizeTimer = null;
+            let lastWidth = 0;
+
+            function sizeAndRenderSphere() {
+                const container = document.getElementById("icon-cloud-container");
+                const canvas = document.getElementById("iconCanvas");
+                if (!container || !canvas || typeof TagCanvas === "undefined") return;
+
+                const width = Math.max(280, Math.floor(container.clientWidth));
+                const isMobile = window.innerWidth <= 768;
+                const height = isMobile
+                    ? Math.max(230, Math.min(280, Math.round(width * 0.65)))
+                    : Math.max(280, Math.min(400, Math.round(width * 0.36)));
+
+                if (Math.abs(width - lastWidth) < 8 && canvas.width === width && canvas.height === height) {
+                    return;
+                }
+                lastWidth = width;
+
+                canvas.width = width;
+                canvas.height = height;
+
+                try {
+                    if (typeof TagCanvas.Delete === "function") {
+                        TagCanvas.Delete("iconCanvas");
+                    }
                     TagCanvas.Start("iconCanvas", "icon-tags", {
                         textColour: null,
                         outlineColour: "transparent",
@@ -532,7 +469,9 @@
                         zoom: 1.0,
                         imageMode: "image",
                         imagePosition: "centre",
-                        imageScale: 0.35,
+                        imageScale: isMobile ? 0.42 : 0.48,
+                        stretchX: 1.35,
+                        stretchY: 0.85,
                         dragControl: false,
                         wheelZoom: false,
                         noSelect: true,
@@ -541,13 +480,29 @@
                         mouse: true,
                         clickToFront: 500
                     });
+                } catch (e) {
+                    console.log("TagCanvas render error:", e);
+                    container.style.display = "none";
                 }
-            } catch (e) {
-                console.log("TagCanvas fallback triggered:", e);
-                const container = document.getElementById("icon-cloud-container");
-                if (container) container.style.display = "none";
             }
-        });
+
+            window.addEventListener("DOMContentLoaded", sizeAndRenderSphere);
+            window.addEventListener("load", sizeAndRenderSphere);
+
+            window.addEventListener("resize", () => {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(sizeAndRenderSphere, 180);
+            });
+
+            if (typeof ResizeObserver !== "undefined") {
+                const ro = new ResizeObserver(() => {
+                    clearTimeout(resizeTimer);
+                    resizeTimer = setTimeout(sizeAndRenderSphere, 180);
+                });
+                const target = document.getElementById("icon-cloud-container");
+                if (target) ro.observe(target);
+            }
+        })();
     </script>
 </body>
 </html>
