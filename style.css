@@ -746,16 +746,17 @@ body::after {
     box-shadow: 0 20px 40px -15px rgba(56, 189, 248, 0.15);
 }
 
-/* Certifications Section */
+/* Certifications & Education Section */
 .certs-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
     gap: 24px;
 }
 
 .cert-meta {
     display: flex;
     justify-content: space-between;
+    gap: 10px;
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.75rem;
     color: var(--text-muted);
@@ -767,6 +768,14 @@ body::after {
     font-weight: 600;
 }
 
+.accent-cyan .cert-issuer {
+    color: var(--accent-blue);
+}
+
+.accent-violet .cert-issuer {
+    color: var(--accent-violet);
+}
+
 .verify-link {
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.8rem;
@@ -774,6 +783,10 @@ body::after {
     text-decoration: none;
     display: inline-block;
     margin-top: auto;
+}
+
+.verify-link.degree-badge {
+    color: var(--text-muted);
 }
 
 /* Technology Matrix Section */
